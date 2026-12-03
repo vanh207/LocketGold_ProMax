@@ -72,7 +72,7 @@ revenuecat = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(re
 deleteHeader = type=http-request,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers),script-path=https://raw.githubusercontent.com/duyvinh09/Module_IOS/refs/heads/main/js/deleteHeader.js,timeout=60
 
 # Tu dong nap danh sach filter (Da xoa dau < >)
-LocketFilters = type=http-response,pattern=^https:\/\/(firebaseremoteconfig\.googleapis\.com\/v1\/projects\/.*\/namespaces\/firebase:fetch|us-central1-locket-4252a\.cloudfunctions\.net\/.*),requires-body=1,max-size=-1,script-path=https://gist.githubusercontent.com/vanh207/f3fc3ebb543ab095bc2b8a8c941c1c14/raw/e352bf7bbc6c148f7ccf66225a772b7a8acdbb3d/gistfile1.txt,timeout=60
+LocketFilters = type=http-response,pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/.*\/namespaces\/firebase:fetch,requires-body=1,max-size=500000,timeout=120,script-path=https://gist.githubusercontent.com/vanh207/f3fc3ebb543ab095bc2b8a8c941c1c14/raw/d47458bf5e6c8b9f7554499fe30e2c57785c7a1e/gistfile1.txt
 
 [Map Local]
 # Chan initplayback cua googlevideo.
